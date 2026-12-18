@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.NOXWorld" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#090b22</item>
+        <item name="android:statusBarColor">#090b22</item>
+        <item name="android:navigationBarColor">#090b22</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
